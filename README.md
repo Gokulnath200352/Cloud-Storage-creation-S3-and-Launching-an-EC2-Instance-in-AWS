@@ -60,3 +60,8 @@ Snap Shots:
 ****<img width="1037" height="506" alt="image" src="https://github.com/user-attachments/assets/5dd397c5-998c-4ad9-9906-cba044acba85" />
 
 <img width="1037" height="566" alt="image" src="https://github.com/user-attachments/assets/52f2ce5e-3000-4394-b32a-cf89fb42e320" />
+
+
+Result:
+Thus, a Simple Storage Service (S3) and EC2 (Elastic Compute Cloud) - instance has been successfully created and launched in AWS
+ 
